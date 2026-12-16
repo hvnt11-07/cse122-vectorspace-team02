@@ -13,10 +13,10 @@ Học phần: Phát triển ứng dụng web cơ bản (CSE122) - Nhóm [02]
 
 ## Cách chạy
 
-bash
+''' bash
 npm install -g json-server@0.17.4
 json-server --watch db.json --port 3001
-
+'''
 Mở các trang trong `pages/` bằng Live Server của VS Code.
 
 ## Quy ước làm việc
