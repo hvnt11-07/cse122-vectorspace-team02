@@ -1,0 +1,132 @@
+{
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Ma trận"
+    }
+  ],
+  "lessons": [
+    {
+      "id": 1,
+      "chapterId": 1,
+      "title": "Phép cộng ma trận",
+      "content": "Cộng các phần tử cùng vị trí."
+    },
+    {
+      "id": 2,
+      "chapterId": 1,
+      "title": "Phép trừ ma trận",
+      "content": "Trừ các phần tử cùng vị trí."
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "lessonId": 1,
+      "text": "Tính A + B",
+      "A": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "B": [
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "options": [
+        [
+          [
+            6,
+            8
+          ],
+          [
+            10,
+            12
+          ]
+        ],
+        [
+          [
+            5,
+            12
+          ],
+          [
+            21,
+            32
+          ]
+        ]
+      ],
+      "answer": 0
+    },
+    {
+      "id": 2,
+      "lessonId": 2,
+      "text": "Tính A - B",
+      "A": [
+        [
+          5,
+          7
+        ],
+        [
+          9,
+          8
+        ]
+      ],
+      "B": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "options": [
+        [
+          [
+            6,
+            9
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        [
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            4
+          ]
+        ]
+      ],
+      "answer": 1
+    }
+  ],
+  "progress": [
+    {
+      "questionId": 1,
+      "correct": true,
+      "id": 1
+    },
+    {
+      "questionId": 2,
+      "correct": true,
+      "id": 2
+    }
+  ]
+}
