@@ -2,21 +2,127 @@
   "chapters": [
     {
       "id": 1,
-      "title": "Ma trận"
+      "courseId": 1,
+      "title": "Ma trận",
+      "order": 1,
+      "status": "active",
+      "createdAt": "2026-09-01T08:00:00Z",
+      "updatedAt": "2026-09-01T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "courseId": 1,
+      "title": "Định thức",
+      "order": 2,
+      "status": "active",
+      "createdAt": "2026-09-02T08:00:00Z",
+      "updatedAt": "2026-09-02T08:00:00Z"
+    },
+    {
+      "id": 3,
+      "courseId": 1,
+      "title": "Hệ phương trình tuyến tính",
+      "order": 3,
+      "status": "active",
+      "createdAt": "2026-09-03T08:00:00Z",
+      "updatedAt": "2026-09-03T08:00:00Z"
+    },
+    {
+      "id": 4,
+      "courseId": 1,
+      "title": "Không gian vector",
+      "order": 4,
+      "status": "active",
+      "createdAt": "2026-09-04T08:00:00Z",
+      "updatedAt": "2026-09-04T08:00:00Z"
+    },
+    {
+      "id": 5,
+      "courseId": 1,
+      "title": "Ánh xạ tuyến tính",
+      "order": 5,
+      "status": "archived",
+      "createdAt": "2026-09-05T08:00:00Z",
+      "updatedAt": "2026-09-05T08:00:00Z"
     }
   ],
   "lessons": [
     {
       "id": 1,
       "chapterId": 1,
+      "courseId": 1,
       "title": "Phép cộng ma trận",
-      "content": "Cộng các phần tử cùng vị trí."
+      "content": "Cộng các phần tử cùng vị trí.",
+      "status": "published",
+      "hasMatrixSim": true,
+      "createdAt": "2026-09-02T08:00:00Z",
+      "updatedAt": "2026-09-02T08:00:00Z"
     },
     {
       "id": 2,
       "chapterId": 1,
+      "courseId": 1,
       "title": "Phép trừ ma trận",
-      "content": "Trừ các phần tử cùng vị trí."
+      "content": "Trừ các phần tử cùng vị trí.",
+      "status": "published",
+      "hasMatrixSim": true,
+      "createdAt": "2026-09-03T08:00:00Z",
+      "updatedAt": "2026-09-03T08:00:00Z"
+    },
+    {
+      "id": 3,
+      "chapterId": 1,
+      "courseId": 1,
+      "title": "Phép nhân ma trận",
+      "content": "Phần tử c(i,j) của tích AB bằng tổng các tích a(i,k)·b(k,j). Số cột của A phải bằng số dòng của B, và AB nói chung khác BA.",
+      "status": "published",
+      "hasMatrixSim": true,
+      "createdAt": "2026-09-04T08:00:00Z",
+      "updatedAt": "2026-09-04T08:00:00Z"
+    },
+    {
+      "id": 4,
+      "chapterId": 2,
+      "courseId": 1,
+      "title": "Định thức của ma trận vuông",
+      "content": "Định thức 2x2: ad - bc. Với 3x3 dùng quy tắc Sarrus hoặc khai triển theo dòng. Ma trận khả nghịch khi và chỉ khi định thức khác 0.",
+      "status": "published",
+      "hasMatrixSim": false,
+      "createdAt": "2026-09-05T08:00:00Z",
+      "updatedAt": "2026-09-05T08:00:00Z"
+    },
+    {
+      "id": 5,
+      "chapterId": 3,
+      "courseId": 1,
+      "title": "Khử Gauss và hạng ma trận",
+      "content": "Dùng các phép biến đổi sơ cấp theo dòng để đưa ma trận về dạng bậc thang. Hạng của ma trận bằng số dòng khác 0 của dạng bậc thang.",
+      "status": "draft",
+      "hasMatrixSim": true,
+      "createdAt": "2026-09-06T08:00:00Z",
+      "updatedAt": "2026-09-06T08:00:00Z"
+    },
+    {
+      "id": 6,
+      "chapterId": 4,
+      "courseId": 1,
+      "title": "Không gian vector và cơ sở",
+      "content": "Cơ sở là tập vector độc lập tuyến tính và sinh ra toàn bộ không gian. Số vector trong cơ sở là số chiều.",
+      "status": "draft",
+      "hasMatrixSim": true,
+      "createdAt": "2026-09-07T08:00:00Z",
+      "updatedAt": "2026-09-07T08:00:00Z"
+    },
+    {
+      "id": 7,
+      "chapterId": 5,
+      "courseId": 1,
+      "title": "Phép biến đổi tuyến tính",
+      "content": "Ánh xạ T giữ nguyên phép cộng và nhân vô hướng. Trong R2, ma trận biểu diễn các phép xoay, co dãn, chiếu.",
+      "status": "closed",
+      "hasMatrixSim": true,
+      "createdAt": "2026-09-08T08:00:00Z",
+      "updatedAt": "2026-09-08T08:00:00Z"
     }
   ],
   "questions": [
@@ -66,7 +172,11 @@
           ]
         ]
       ],
-      "answer": 0
+      "answer": 0,
+      "type": "trac_nghiem",
+      "topic": "cong_tru_ma_tran",
+      "difficulty": "de",
+      "status": "active"
     },
     {
       "id": 2,
@@ -114,7 +224,148 @@
           ]
         ]
       ],
-      "answer": 1
+      "answer": 1,
+      "type": "trac_nghiem",
+      "topic": "cong_tru_ma_tran",
+      "difficulty": "de",
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "lessonId": 3,
+      "type": "trac_nghiem",
+      "topic": "nhan_ma_tran",
+      "text": "Tính A · B",
+      "options": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      ],
+      "answer": 0,
+      "difficulty": "trung_binh",
+      "status": "active",
+      "A": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "B": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "lessonId": 4,
+      "type": "trac_nghiem",
+      "topic": "dinh_thuc",
+      "text": "Định thức của ma trận [[2,3],[1,4]] là?",
+      "options": [
+        "5",
+        "8",
+        "11",
+        "-5"
+      ],
+      "answer": 0,
+      "difficulty": "de",
+      "status": "active"
+    },
+    {
+      "id": 5,
+      "lessonId": 4,
+      "type": "trac_nghiem",
+      "topic": "dinh_thuc",
+      "text": "Nếu det(A) = 0 thì ma trận A:",
+      "options": [
+        "Khả nghịch",
+        "Không khả nghịch",
+        "Có hạng bằng cấp của nó",
+        "Là ma trận đơn vị"
+      ],
+      "answer": 1,
+      "difficulty": "trung_binh",
+      "status": "active"
+    },
+    {
+      "id": 6,
+      "lessonId": 5,
+      "type": "trac_nghiem",
+      "topic": "hang",
+      "text": "Hạng của ma trận [[1,2],[2,4]] là?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "difficulty": "trung_binh",
+      "status": "active"
+    },
+    {
+      "id": 7,
+      "lessonId": 6,
+      "type": "trac_nghiem",
+      "topic": "co_so",
+      "text": "Số chiều của không gian R^3 là?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "difficulty": "de",
+      "status": "active"
+    },
+    {
+      "id": 8,
+      "lessonId": 5,
+      "type": "tu_luan",
+      "topic": "khu_gauss",
+      "text": "Dùng khử Gauss giải hệ: x + y + z = 6; 2y + 5z = -4; 2x + 5y - z = 27.",
+      "options": [],
+      "answer": "x = 5, y = 3, z = -2",
+      "difficulty": "kho",
+      "status": "active"
     }
   ],
   "progress": [
@@ -127,6 +378,343 @@
       "questionId": 2,
       "correct": true,
       "id": 2
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "Đại số tuyến tính",
+      "semester": "HKI",
+      "status": "active",
+      "createdAt": "2026-09-01T08:00:00Z",
+      "updatedAt": "2026-09-01T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Đại số tuyến tính",
+      "semester": "HKII",
+      "status": "active",
+      "createdAt": "2026-09-01T08:10:00Z",
+      "updatedAt": "2026-09-01T08:10:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Đại số tuyến tính nâng cao",
+      "semester": "HKI",
+      "status": "active",
+      "createdAt": "2026-09-02T09:00:00Z",
+      "updatedAt": "2026-09-02T09:00:00Z"
+    },
+    {
+      "id": 4,
+      "title": "Đại số tuyến tính cho Khoa học máy tính",
+      "semester": "HKII",
+      "status": "active",
+      "createdAt": "2026-09-03T09:00:00Z",
+      "updatedAt": "2026-09-03T09:00:00Z"
+    },
+    {
+      "id": 5,
+      "title": "Đại số tuyến tính (khóa cũ)",
+      "semester": "HKI 2025",
+      "status": "archived",
+      "createdAt": "2025-09-01T08:00:00Z",
+      "updatedAt": "2026-06-30T08:00:00Z"
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "name": "Nguyễn Văn An",
+      "email": "an.nv@example.com",
+      "status": "active",
+      "createdAt": "2026-09-05T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Trần Thị Bình",
+      "email": "binh.tt@example.com",
+      "status": "active",
+      "createdAt": "2026-09-05T08:05:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Lê Minh Châu",
+      "email": "chau.lm@example.com",
+      "status": "active",
+      "createdAt": "2026-09-05T08:10:00Z"
+    },
+    {
+      "id": 4,
+      "name": "Phạm Quốc Dũng",
+      "email": "dung.pq@example.com",
+      "status": "active",
+      "createdAt": "2026-09-06T08:00:00Z"
+    },
+    {
+      "id": 5,
+      "name": "Hoàng Thu Hà",
+      "email": "ha.ht@example.com",
+      "status": "active",
+      "createdAt": "2026-09-06T08:20:00Z"
+    },
+    {
+      "id": 6,
+      "name": "Vũ Đức Huy",
+      "email": "huy.vd@example.com",
+      "status": "pending",
+      "createdAt": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": 7,
+      "name": "Đặng Khánh Linh",
+      "email": "linh.dk@example.com",
+      "status": "active",
+      "createdAt": "2026-09-07T08:00:00Z"
+    },
+    {
+      "id": 8,
+      "name": "Bùi Thanh Tùng",
+      "email": "tung.bt@example.com",
+      "status": "disabled",
+      "createdAt": "2026-09-07T08:30:00Z"
+    }
+  ],
+  "assignments": [
+    {
+      "id": 1,
+      "lessonId": 1,
+      "title": "Bài tập cộng ma trận",
+      "difficulty": "de",
+      "dueDate": "2026-12-05",
+      "status": "closed"
+    },
+    {
+      "id": 2,
+      "lessonId": 2,
+      "title": "Bài tập trừ ma trận",
+      "difficulty": "de",
+      "dueDate": "2026-12-12",
+      "status": "closed"
+    },
+    {
+      "id": 3,
+      "lessonId": 5,
+      "title": "Bài tập khử Gauss",
+      "difficulty": "trung_binh",
+      "dueDate": "2027-01-12",
+      "status": "open"
+    },
+    {
+      "id": 4,
+      "lessonId": 5,
+      "title": "Bài tập tìm hạng ma trận",
+      "difficulty": "trung_binh",
+      "dueDate": "2027-01-19",
+      "status": "open"
+    },
+    {
+      "id": 5,
+      "lessonId": 4,
+      "title": "Bài tập định thức 3x3",
+      "difficulty": "kho",
+      "dueDate": "2027-01-26",
+      "status": "open"
+    },
+    {
+      "id": 6,
+      "lessonId": 6,
+      "title": "Bài tập cơ sở và số chiều của không gian con",
+      "difficulty": "kho",
+      "dueDate": "2027-02-02",
+      "status": "draft"
+    }
+  ],
+  "exams": [
+    {
+      "id": 1,
+      "courseId": 1,
+      "title": "Kiểm tra 15 phút - Ma trận",
+      "durationMinutes": 15,
+      "questionIds": [
+        1,
+        2
+      ],
+      "status": "closed"
+    },
+    {
+      "id": 2,
+      "courseId": 1,
+      "title": "Kiểm tra giữa kỳ",
+      "durationMinutes": 45,
+      "questionIds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "open"
+    },
+    {
+      "id": 3,
+      "courseId": 1,
+      "title": "Kiểm tra cuối kỳ",
+      "durationMinutes": 90,
+      "questionIds": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "status": "draft"
+    },
+    {
+      "id": 4,
+      "courseId": 2,
+      "title": "Kiểm tra thử HKII",
+      "durationMinutes": 30,
+      "questionIds": [
+        1,
+        6,
+        7
+      ],
+      "status": "open"
+    },
+    {
+      "id": 5,
+      "courseId": 5,
+      "title": "Đề khóa cũ",
+      "durationMinutes": 60,
+      "questionIds": [
+        2,
+        7
+      ],
+      "status": "archived"
+    }
+  ],
+  "submissions": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "assignmentId": 1,
+      "answer": "A + B = [[6,8],[10,12]]",
+      "score": 9.5,
+      "feedback": "Làm đúng và trình bày rõ.",
+      "status": "graded",
+      "submittedAt": "2026-12-04T09:30:00Z"
+    },
+    {
+      "id": 2,
+      "studentId": 2,
+      "assignmentId": 1,
+      "answer": "A + B = [[6,8],[10,12]]",
+      "score": 10,
+      "feedback": "Chính xác.",
+      "status": "graded",
+      "submittedAt": "2026-12-04T10:00:00Z"
+    },
+    {
+      "id": 3,
+      "studentId": 3,
+      "assignmentId": 1,
+      "answer": "A + B = [[5,12],[21,32]]",
+      "score": 4,
+      "feedback": "Nhầm phép cộng với phép nhân từng phần tử.",
+      "status": "graded",
+      "submittedAt": "2026-12-05T08:00:00Z"
+    },
+    {
+      "id": 4,
+      "studentId": 4,
+      "assignmentId": 2,
+      "answer": "A - B = [[4,5],[6,4]]",
+      "score": 8,
+      "feedback": "Đúng kết quả, thiếu bước trung gian.",
+      "status": "graded",
+      "submittedAt": "2026-12-11T14:00:00Z"
+    },
+    {
+      "id": 5,
+      "studentId": 5,
+      "assignmentId": 2,
+      "answer": "A - B = [[6,9],[12,12]]",
+      "score": 5.5,
+      "feedback": "Cộng thay vì trừ.",
+      "status": "graded",
+      "submittedAt": "2026-12-11T15:20:00Z"
+    },
+    {
+      "id": 6,
+      "studentId": 1,
+      "assignmentId": 2,
+      "answer": "A - B = [[4,5],[6,4]]",
+      "score": 7,
+      "feedback": "Khá tốt.",
+      "status": "graded",
+      "submittedAt": "2026-12-12T09:00:00Z"
+    },
+    {
+      "id": 7,
+      "studentId": 2,
+      "assignmentId": 3,
+      "answer": "Biến đổi dòng 2 = dòng 2 - 2*dòng 1, sau đó...",
+      "score": 8.5,
+      "feedback": "Các bước biến đổi hợp lý.",
+      "status": "graded",
+      "submittedAt": "2026-12-14T09:30:00Z"
+    },
+    {
+      "id": 8,
+      "studentId": 3,
+      "assignmentId": 3,
+      "answer": "Em chưa biết cách khử dòng 3.",
+      "score": 2,
+      "feedback": "Cần ôn lại biến đổi sơ cấp theo dòng.",
+      "status": "graded",
+      "submittedAt": "2026-12-14T11:00:00Z"
+    },
+    {
+      "id": 9,
+      "studentId": 4,
+      "assignmentId": 3,
+      "answer": "Ta biến đổi dòng 2 = dòng 2 - 2*dòng 1...",
+      "score": null,
+      "feedback": "",
+      "status": "pending",
+      "submittedAt": "2026-12-15T09:30:00Z"
+    },
+    {
+      "id": 10,
+      "studentId": 5,
+      "assignmentId": 4,
+      "answer": "Hạng của ma trận bằng 2 vì có 2 dòng độc lập.",
+      "score": null,
+      "feedback": "",
+      "status": "pending",
+      "submittedAt": "2026-12-16T08:45:00Z"
+    },
+    {
+      "id": 11,
+      "studentId": 7,
+      "assignmentId": 2,
+      "answer": "A - B = [[4,5],[6,4]]",
+      "score": null,
+      "feedback": "",
+      "status": "late",
+      "submittedAt": "2026-12-14T20:00:00Z"
+    },
+    {
+      "id": 12,
+      "studentId": 8,
+      "assignmentId": 3,
+      "answer": "",
+      "score": 0,
+      "feedback": "Bài làm để trống, không hợp lệ.",
+      "status": "rejected",
+      "submittedAt": "2026-12-15T22:10:00Z"
     }
   ]
 }
