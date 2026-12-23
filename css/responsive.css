@@ -1,0 +1,35 @@
+/* VectorSpace - responsive.css: Tablet 768, Mobile 375. Nạp sau style.css */
+
+/* Tablet: sidebar thu gọn 72px */
+@media (max-width: 1023px) {
+  .vs-sidebar { width: var(--vs-sidebar-tablet); }
+  .vs-main { margin-left: var(--vs-sidebar-tablet); }
+  .vs-sidebar .vs-logo-text,
+  .vs-sidebar .vs-nav-label,
+  .vs-sidebar .vs-user-info,
+  .vs-sidebar-role { display: none; }
+  .vs-sidebar-brand, .vs-nav-item, .vs-user-chip { justify-content: center; }
+  .vs-sidebar-brand { padding: 0; }
+  .vs-stats-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Mobile: sidebar thành drawer 280px */
+@media (max-width: 767px) {
+  body { font-size: 14px; }
+  .vs-sidebar { width: var(--vs-sidebar-drawer); height: 100dvh; transform: translateX(-100%); }
+  .vs-sidebar.open { transform: translateX(0); }
+  .vs-overlay.open { display: block; }
+  .vs-main { margin-left: 0; }
+  .vs-sidebar .vs-logo-text,
+  .vs-sidebar .vs-nav-label,
+  .vs-sidebar .vs-user-info { display: block; }
+  .vs-sidebar-role { display: flex; }
+  .vs-sidebar-brand { justify-content: flex-start; padding: 0 var(--vs-space-20); }
+  .vs-nav-item, .vs-user-chip { justify-content: flex-start; }
+  .vs-hamburger { display: inline-flex; }
+  .vs-header, .vs-navbar-guest { padding: 0 var(--vs-space-16); }
+  .vs-guest-links { display: none; }
+  .vs-logo img { width: 28px; height: 28px; }
+  .vs-content { padding: var(--vs-space-16); }
+  .vs-stats-grid { grid-template-columns: 1fr; }
+}
