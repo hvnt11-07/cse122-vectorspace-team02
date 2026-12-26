@@ -23,3 +23,8 @@ Mở các trang trong `pages/` bằng Live Server của VS Code.
 
 - Nhánh: main / dev / feature/...
 - Commit: feat:, fix:, style:, refactor:, docs:
+
+## Thiết kế & Quản lý dự án
+- **Figma (UI/UX Design):** [Xem thiết kế trên Figma](https://www.figma.com/design/71yalK9nc4vvOTH8CfDIck/Vector-space?node-id=0-1&t=fk37XJjVq8S9UD0r-1)
+- **Trello (Phân công công việc):** [Xem bảng Trello](https://trello.com/invite/b/6b16d9046ad88788f30737db/ATTId6f2b4ee5f5a22dff0da759f5e32e049E51D25CD/bakhi)
+
